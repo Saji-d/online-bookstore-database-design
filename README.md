@@ -34,7 +34,7 @@ The database includes the following core entities:
 
 Key relationships:
 - One-to-Many (Customer–Order, Customer–Payment)
-- Many-to-Many (Order–Book, Book–Genre)
+- Many-to-Many by design (Order–Book, Book–Genre), implemented with foreign-key columns; junction tables would be the fully normalized form
 
 ---
 
